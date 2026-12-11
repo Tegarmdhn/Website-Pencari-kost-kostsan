@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 16px; /* Standar penuh 100% (16px) agar seluruh skala Tailwind proporsional */
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto; /* Dikontrol penuh oleh Lenis Smooth Scroll */
+    zoom: 1;
+  }
+
+  body {
+    font-size: 1rem;
+    line-height: 1.6;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    zoom: 1;
+    transform: none;
+  }
+
+  #root {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+  }
+
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+}
+
+/* Custom Range Slider Emerald Theme */
+input[type='range'].kostify-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 9999px;
+  background: #d1fae5;
+  outline: none;
+}
+
+input[type='range'].kostify-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #105b42;
+  border: 3px solid #ffffff;
+  box-shadow: 0 3px 10px rgba(16, 91, 66, 0.35);
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type='range'].kostify-range::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  background: #167a59;
+}
+
+input[type='range'].kostify-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #105b42;
+  border: 3px solid #ffffff;
+  box-shadow: 0 3px 10px rgba(16, 91, 66, 0.35);
+  cursor: pointer;
+}
